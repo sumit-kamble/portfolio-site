@@ -4,7 +4,31 @@
     <meta charset="UTF-8" />
     <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>portfolio-site</title>
+    <meta
+      name="description"
+      content="Placeholder portfolio for a software engineer. Replace this description with your own professional summary."
+    />
+    <meta name="theme-color" content="#0B1120" />
+    <script>
+      ;(() => {
+        try {
+          const stored = window.localStorage.getItem("portfolio-theme") || "dark"
+          const dark =
+            stored === "dark" ||
+            (stored === "system" &&
+              window.matchMedia("(prefers-color-scheme: dark)").matches)
+          document.documentElement.classList.toggle("dark", dark)
+          document.documentElement.style.colorScheme = dark ? "dark" : "light"
+          document
+            .querySelector('meta[name="theme-color"]')
+            ?.setAttribute("content", dark ? "#0b1120" : "#f8fafc")
+        } catch {
+          document.documentElement.classList.add("dark")
+          document.documentElement.style.colorScheme = "dark"
+        }
+      })()
+    </script>
+    <title>Your Name — Your Role</title>
   </head>
   <body>
     <div id="root"></div>
