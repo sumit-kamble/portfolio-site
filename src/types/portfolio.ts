@@ -30,6 +30,8 @@ export interface Project {
   contributions: string[]
   highlights?: string[]
   architecture?: ProjectArchitecture
+  publishedAt?: string
+  repository?: string
 }
 
 export interface FocusArea {

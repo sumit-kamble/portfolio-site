@@ -34,7 +34,7 @@ export function SiteHeader() {
           to="/"
           className="font-mono text-sm font-semibold tracking-tight text-foreground"
         >
-          yourname<span className="text-primary-text">.dev</span>
+          Sumit<span className="text-primary-text"> Kamble</span>
         </Link>
 
         <nav

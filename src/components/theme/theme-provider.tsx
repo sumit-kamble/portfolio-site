@@ -70,7 +70,7 @@ export function ThemeProvider({
     root.style.colorScheme = resolvedTheme
     document
       .querySelector('meta[name="theme-color"]')
-      ?.setAttribute("content", isDark ? "#0b1120" : "#f8fafc")
+      ?.setAttribute("content", isDark ? "#0d0907" : "#f5eee3")
   }, [resolvedTheme])
 
   const setTheme = useCallback(

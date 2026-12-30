@@ -25,7 +25,7 @@ type ServiceNode = Node<ServiceNodeData, "service">
 
 function ServiceNodeCard({ data }: NodeProps<ServiceNode>) {
   return (
-    <div className="min-w-44 rounded-lg border border-border bg-card px-4 py-3 text-card-foreground shadow-sm">
+    <div className="w-60 rounded-lg border border-border bg-card px-4 py-3 text-card-foreground shadow-sm">
       <Handle
         type="target"
         position={Position.Top}
@@ -35,7 +35,7 @@ function ServiceNodeCard({ data }: NodeProps<ServiceNode>) {
         {data.kind}
       </p>
       <p className="mt-1 text-sm font-medium">{data.label}</p>
-      <p className="mt-1 text-xs text-muted-foreground">{data.detail}</p>
+      <p className="mt-1 text-xs leading-5 text-muted-foreground">{data.detail}</p>
       <Handle
         type="source"
         position={Position.Bottom}

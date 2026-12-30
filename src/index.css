@@ -59,82 +59,133 @@
 :root {
   color-scheme: light;
   --radius: 0.5rem;
-  --background: #f8fafc;
-  --foreground: #0f172a;
-  --surface: #ffffff;
-  --card: #ffffff;
-  --card-foreground: #0f172a;
-  --popover: #ffffff;
-  --popover-foreground: #0f172a;
-  --primary: #2563eb;
-  --primary-foreground: #ffffff;
-  --primary-text: #1d4ed8;
-  --secondary: #f1f5f9;
-  --secondary-foreground: #0f172a;
-  --muted: #f1f5f9;
-  --muted-foreground: #64748b;
-  --accent: #e2e8f0;
-  --accent-foreground: #0f172a;
-  --success: #22c55e;
-  --success-foreground: #052e16;
-  --destructive: #dc2626;
-  --destructive-foreground: #ffffff;
-  --border: #e2e8f0;
-  --input: #e2e8f0;
-  --ring: #2563eb;
-  --chart-1: #2563eb;
-  --chart-2: #22c55e;
-  --chart-3: #64748b;
-  --chart-4: #0f172a;
-  --chart-5: #e2e8f0;
-  --sidebar: #ffffff;
-  --sidebar-foreground: #0f172a;
-  --sidebar-primary: #2563eb;
-  --sidebar-primary-foreground: #ffffff;
-  --sidebar-accent: #f1f5f9;
-  --sidebar-accent-foreground: #0f172a;
-  --sidebar-border: #e2e8f0;
-  --sidebar-ring: #2563eb;
+  --background: #f5eee3;
+  --foreground: #3b2d24;
+  --surface: #fbf5ec;
+  --card: #fffdf8;
+  --card-foreground: #3b2d24;
+  --popover: #fffdf9;
+  --popover-foreground: #3b2d24;
+  --primary: #a85327;
+  --primary-foreground: #fffaf3;
+  --primary-text: #94481f;
+  --secondary: #eee4d6;
+  --secondary-foreground: #3b2d24;
+  --muted: #f1e9dd;
+  --muted-foreground: #6e5c4d;
+  --accent: #e6d8c6;
+  --accent-foreground: #3b2d24;
+  --success: #5a7240;
+  --success-foreground: #f8f9f1;
+  --destructive: #b64736;
+  --destructive-foreground: #fffaf3;
+  --border: #e5d8c8;
+  --input: #d7c6b1;
+  --ring: #a85327;
+  --chart-1: #a85327;
+  --chart-2: #5a7240;
+  --chart-3: #c08562;
+  --chart-4: #3b2d24;
+  --chart-5: #d8c5ad;
+  --sidebar: #fbf5ec;
+  --sidebar-foreground: #3b2d24;
+  --sidebar-primary: #a85327;
+  --sidebar-primary-foreground: #fffaf3;
+  --sidebar-accent: #eee4d6;
+  --sidebar-accent-foreground: #3b2d24;
+  --sidebar-border: #e5d8c8;
+  --sidebar-ring: #a85327;
 }
 
 .dark {
   color-scheme: dark;
-  --background: #0b1120;
-  --foreground: #f1f5f9;
-  --surface: #111827;
-  --card: #151f32;
-  --card-foreground: #f1f5f9;
-  --popover: #151f32;
-  --popover-foreground: #f1f5f9;
-  --primary: #3b82f6;
-  --primary-foreground: #0b1120;
-  --primary-text: #60a5fa;
-  --secondary: #111827;
-  --secondary-foreground: #f1f5f9;
-  --muted: #111827;
-  --muted-foreground: #94a3b8;
-  --accent: #273449;
-  --accent-foreground: #f1f5f9;
-  --success: #22c55e;
-  --success-foreground: #052e16;
-  --destructive: #dc2626;
-  --destructive-foreground: #ffffff;
-  --border: #273449;
-  --input: #273449;
-  --ring: #3b82f6;
-  --chart-1: #3b82f6;
-  --chart-2: #22c55e;
-  --chart-3: #94a3b8;
-  --chart-4: #f1f5f9;
-  --chart-5: #273449;
-  --sidebar: #111827;
-  --sidebar-foreground: #f1f5f9;
-  --sidebar-primary: #3b82f6;
-  --sidebar-primary-foreground: #0b1120;
-  --sidebar-accent: #273449;
-  --sidebar-accent-foreground: #f1f5f9;
-  --sidebar-border: #273449;
-  --sidebar-ring: #3b82f6;
+  --background: #0d0907;
+  --foreground: #f2e8dc;
+  --surface: #15100c;
+  --card: #1c1511;
+  --card-foreground: #f2e8dc;
+  --popover: #221a15;
+  --popover-foreground: #f2e8dc;
+  --primary: #e8a45c;
+  --primary-foreground: #1d1208;
+  --primary-text: #f2b97f;
+  --secondary: #281f19;
+  --secondary-foreground: #f2e8dc;
+  --muted: #201813;
+  --muted-foreground: #b9a694;
+  --accent: #33261e;
+  --accent-foreground: #f2e8dc;
+  --success: #a7b37c;
+  --success-foreground: #151a0c;
+  --destructive: #e27d6c;
+  --destructive-foreground: #200b08;
+  --border: #382a21;
+  --input: #423228;
+  --ring: #e8a45c;
+  --chart-1: #e8a45c;
+  --chart-2: #a7b37c;
+  --chart-3: #cf8f72;
+  --chart-4: #f2e8dc;
+  --chart-5: #6f5948;
+  --sidebar: #15100c;
+  --sidebar-foreground: #f2e8dc;
+  --sidebar-primary: #e8a45c;
+  --sidebar-primary-foreground: #1d1208;
+  --sidebar-accent: #281f19;
+  --sidebar-accent-foreground: #f2e8dc;
+  --sidebar-border: #382a21;
+  --sidebar-ring: #e8a45c;
+}
+
+/* Warm React Flow palette — overrides the cool defaults shipped with @xyflow/react. */
+.react-flow,
+.react-flow.dark {
+  --xy-edge-stroke-default: color-mix(in oklab, var(--muted-foreground) 72%, transparent);
+  --xy-edge-stroke-selected-default: var(--primary);
+  --xy-connectionline-stroke-default: var(--primary);
+  --xy-attribution-background-color-default: transparent;
+  --xy-minimap-background-color-default: var(--surface);
+  --xy-minimap-mask-background-color-default: color-mix(in oklab, var(--background) 70%, transparent);
+  --xy-minimap-mask-stroke-color-default: transparent;
+  --xy-minimap-node-background-color-default: var(--border);
+  --xy-minimap-node-stroke-color-default: transparent;
+  --xy-background-color-default: transparent;
+  --xy-background-pattern-dots-color-default: color-mix(in oklab, var(--muted-foreground) 42%, transparent);
+  --xy-background-pattern-lines-color-default: var(--border);
+  --xy-background-pattern-cross-color-default: var(--border);
+  --xy-node-color-default: var(--foreground);
+  --xy-node-border-default: 1px solid var(--border);
+  --xy-node-background-color-default: var(--card);
+  --xy-node-group-background-color-default: color-mix(in oklab, var(--card) 50%, transparent);
+  --xy-node-boxshadow-hover-default: 0 1px 4px 1px color-mix(in oklab, var(--foreground) 8%, transparent);
+  --xy-node-boxshadow-selected-default: 0 0 0 0.5px var(--primary);
+  --xy-handle-background-color-default: var(--primary);
+  --xy-handle-border-color-default: var(--card);
+  --xy-selection-background-color-default: color-mix(in oklab, var(--primary) 18%, transparent);
+  --xy-selection-border-default: 1px dotted var(--primary);
+  --xy-controls-button-background-color-default: var(--card);
+  --xy-controls-button-background-color-hover-default: var(--accent);
+  --xy-controls-button-color-default: var(--foreground);
+  --xy-controls-button-color-hover-default: var(--foreground);
+  --xy-controls-button-border-color-default: var(--border);
+  --xy-controls-box-shadow-default: 0 1px 4px rgb(0 0 0 / 0.12);
+  --xy-edge-label-background-color-default: var(--card);
+  --xy-edge-label-color-default: var(--foreground);
+  --xy-resize-background-color-default: var(--primary);
+}
+
+.react-flow__attribution,
+.react-flow__attribution a {
+  color: var(--muted-foreground);
+}
+
+@utility bg-dot-grid {
+  background-image: radial-gradient(
+    circle,
+    color-mix(in oklab, var(--primary) 32%, transparent) 1px,
+    transparent 1px
+  );
+  background-size: 18px 18px;
 }
 
 @layer base {
@@ -144,6 +195,7 @@
 
   html {
     @apply font-sans;
+    scroll-behavior: smooth;
   }
 
   body {

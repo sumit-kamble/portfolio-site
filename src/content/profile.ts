@@ -1,44 +1,62 @@
-import type { ContactLink, FocusArea } from "@/types/portfolio"
+import type { ContactLink, FocusArea } from "@/types/portfolio";
 
 export const profile = {
-  name: "Your Name",
-  role: "Your Role",
-  headline: "Your headline goes here.",
+  name: "Sumit Kamble",
+  role: "Software Engineer",
+  headline: "Hi, I'm Sumit",
   summary:
-    "Short professional summary placeholder. Describe your engineering focus, the kinds of systems you build, and the problems you like to solve.",
+    "Building scalable backend systems, exploring distributed architectures and engineering practical AI applications.",
   focusAreas: [
     {
-      title: "Focus Area One",
+      title: "Backend",
       description:
-        "Short description of an engineering focus area and the kind of work it involves.",
+        "Designing and developing backend services, APIs and microservice based applications. Focused on clean architecture, performance optimization and maintainable code.",
     },
     {
-      title: "Focus Area Two",
+      title: "Systems",
       description:
-        "Short description of a second area of technical focus.",
+        "Building low level systems, like an HTTP/1.1 server, chat rooms. Exploring TCP, HTTP internals, connection management and concurrent request handling.",
     },
     {
-      title: "Focus Area Three",
+      title: "Applied AI",
       description:
-        "Short description of a third area of technical focus.",
+        "Building AI-powered applications using LLMs, Retrieval-Augmented Generation (RAG). Integrating AI capabilities into applications.",
     },
   ] satisfies FocusArea[],
   stackHighlights: [
-    "Technology 1",
-    "Technology 2",
-    "Technology 3",
-    "Technology 4",
-    "Technology 5",
-    "Technology 6",
-    "Technology 7",
-    "Technology 8",
-    "Technology 9",
-    "Technology 10",
+    "Java /Spring-Boot",
+    "Go",
+    "C++",
+    "Python /FastAPI",
+    "React",
+    "PostgreSQL",
+    "Docker",
+    "Kubernetes",
+    "AWS",
+    "GCP",
+    "Kafka",
+    "RabbitMQ",
   ],
   contactLinks: [
-    { label: "Email", value: "your.email@example.com", href: null },
-    { label: "GitHub", value: "github.com/your-username", href: null },
-    { label: "LinkedIn", value: "linkedin.com/in/your-username", href: null },
-    { label: "Resume", value: "Resume PDF placeholder", href: null },
+    {
+      label: "Email",
+      value: "sumitbkamble2@gmail.com",
+      href: "mailto:sumitbkamble2@gmail.com",
+    },
+    {
+      label: "GitHub",
+      value: "github.com/sumit-kamble",
+      href: "https://github.com/sumit-kamble",
+    },
+    {
+      label: "LinkedIn",
+      value: "linkedin.com/in/sumitkamble7",
+      href: "https://www.linkedin.com/in/sumitkamble7",
+    },
+    {
+      label: "Resume",
+      value: "sumit-kamble-resume",
+      href: "https://drive.google.com/file/d/1y1aoHFyfQL0XImVb4n_Ag61no1fesFXW/view",
+    },
   ] satisfies ContactLink[],
-}
+};
