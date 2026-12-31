@@ -52,8 +52,8 @@ export function Component() {
   );
   const hasArchitecture = Boolean(project.architecture);
   const sections = [
-    { id: "contributions", label: "Engineering contributions" },
-    ...(hasHighlights ? [{ id: "features", label: "Selected features" }] : []),
+    { id: "development", label: "Development" },
+    ...(hasHighlights ? [{ id: "features", label: "Features" }] : []),
     ...(hasArchitecture
       ? [{ id: "architecture", label: "System architecture" }]
       : []),
@@ -186,25 +186,25 @@ export function Component() {
         </aside>
 
         <article className="min-w-0 space-y-12">
-          <section id="contributions" className="scroll-mt-24">
+          <section id="development" className="scroll-mt-24">
             <div className="flex items-baseline gap-3 border-b border-border pb-3">
               <span className="font-mono text-[11px] tracking-widest text-primary-text">
-                {sectionNumber("contributions")}
+                {sectionNumber("development")}
               </span>
               <h2 className="text-xl font-medium tracking-tight text-foreground sm:text-2xl">
-                Engineering contributions
+                Development
               </h2>
             </div>
             <ol className="divide-y divide-border/60">
-              {project.contributions.map((contribution, index) => (
+              {project.development.map((development, index) => (
                 <li
-                  key={contribution}
+                  key={development}
                   className="grid grid-cols-[32px_minmax(0,1fr)] gap-3 py-4 text-sm leading-6 text-muted-foreground sm:grid-cols-[44px_minmax(0,1fr)]"
                 >
-                  <span className="pt-0.5 font-mono text-[10px] tracking-widest text-muted-foreground/80">
-                    {String(index + 1).padStart(2, "0")}
+                  <span className="pt-0.5 font-mono text-[10px] tracking-wide text-muted-foreground/80">
+                    {String(index + 1).padStart(2, ".")}
                   </span>
-                  <span>{contribution}</span>
+                  <span>{development}</span>
                 </li>
               ))}
             </ol>
@@ -217,7 +217,7 @@ export function Component() {
                   {sectionNumber("features")}
                 </span>
                 <h2 className="text-xl font-medium tracking-tight text-foreground sm:text-2xl">
-                  Selected features
+                  Features
                 </h2>
               </div>
               <ul className="grid sm:grid-cols-2 sm:gap-x-8">
@@ -227,7 +227,7 @@ export function Component() {
                     className="flex gap-3 border-b border-border/60 py-4 text-sm leading-6 text-muted-foreground"
                   >
                     <span className="pt-0.5 font-mono text-[10px] tracking-widest text-primary-text/90">
-                      {String(index + 1).padStart(2, "0")}
+                      {String(index + 1).padStart(2, ".")}
                     </span>
                     <span>{highlight}</span>
                   </li>
